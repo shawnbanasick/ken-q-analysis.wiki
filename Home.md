@@ -18,7 +18,8 @@ You can search the web version of the guide by using the input area at the top-l
 
 <br>
 
-[[images/Introduction/88x31.png]](http://creativecommons.org/licenses/by-nc-sa/4.0/) Shawn Banasick, 2018
+[![Creative Commons License](/images/Introduction/88x31.png)](http://creativecommons.org/licenses/by-nc-sa/4.0/) Shawn Banasick, 2018
+(http://creativecommons.org/licenses/by-nc-sa/4.0/) Shawn Banasick, 2018
 
 ©2018 by Shawn Banasick. __Ken-Q Analysis Reference Guide__
 Available under a Creative Commons Attribution-NonCommercial-ShareAlike International License
