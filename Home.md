@@ -1,4 +1,4 @@
-
+[[images/Introduction/Screen Shot 2018-03-05 at 10.00.04.png]]
 # Reference Guide &nbsp;&nbsp;&nbsp;_v1.0.3_
 Ken-Q Analysis brings the interactivity and convenience of the web to Q-methodology. It is a web application, so after the page has loaded there is no further communication with the server. All matrix calculations, factor rotations, and file downloads are processed in your browser. __Your data never leave your web browser.__ Therefore, the speed of the matrix calculations, table updates, and image displays will depend on the processing power of your computer. Analyzing smaller datasets will likely be quick and responsive, but when working with large datasets you may experience some delay.
 
