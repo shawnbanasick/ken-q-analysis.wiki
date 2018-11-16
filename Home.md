@@ -15,9 +15,6 @@ Ken-Q Analysis brings the interactivity and convenience of the web to Q-methodol
 ## Report bugs / errors / issues
 Contact the developer at:&nbsp;&nbsp;&nbsp;&nbsp; ken.q.tools@gmail.com
 
-## Search
-You can search the web version of the guide by using the input area at the top-left side of the page.
-
 <br>
 
 [[[images/Introduction/88x31.png]]](http://creativecommons.org/licenses/by-nc-sa/4.0/) Shawn Banasick, 2018
