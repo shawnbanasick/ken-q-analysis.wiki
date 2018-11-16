@@ -1,7 +1,7 @@
 # 1-1. &nbsp;&nbsp; CSV File Input
 ***
 <br>
-![csv-general-image](/assets/Section_1/csvImages/csv1.png)
+![csv-general-image](/images/Section_1/csvImages/csv1.png)
 <br>
 
 ### CSV FAQ:
@@ -14,7 +14,7 @@
 ***
 
 ## Overview Video
-[![Excel Type 1 Data Input](/assets/videoTitles/csvInputTitle.png)](https://youtu.be/mIuezIUst0o)
+[![Excel Type 1 Data Input](/images/videoTitles/csvInputTitle.png)](https://youtu.be/mIuezIUst0o)
 ###[__Video Link__](https://youtu.be/mIuezIUst0o)
 <br>
 ***
