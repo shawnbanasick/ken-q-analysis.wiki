@@ -5,10 +5,12 @@ Ken-Q Analysis brings the interactivity and convenience of the web to Q-methodol
 ### Link: [Ken-Q Analysis&nbsp;&nbsp;&nbsp; _v1.0.3_](https://shawnbanasick.github.io/ken-q-analysis/index.html) 
 
 
-## How to download this guide. 
-* click on the "Ken-Q Analysis Reference Guide" link above.
-* As a PDF file: click the download button to download to your computer
-* As an E-PUB file: click on the dropdown select above, select e-pub file, then download to your computer or smart phone
+## Changelog. 
+* 1.0.4 - () optimized pca calculations, moved reference guide to Github wiki
+* 1.0.3 - (November 9, 2018) added error messaging for Q sorts with no variance
+* 1.0.2 - (September 6, 2018) changed results download buttons 
+* 1.0.1 - (May 19, 2018) fixed minor issues from initial commit
+* 1.0.0 - (May 19, 2018) initial commit
 
 ## Report bugs / errors / issues
 Contact the developer at:&nbsp;&nbsp;&nbsp;&nbsp; ken.q.tools@gmail.com
